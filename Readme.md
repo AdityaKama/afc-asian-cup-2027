@@ -259,13 +259,22 @@ afc-asian-cup-2027/
 │   ├── Group Stage Validation
 │   └── Setup_Catalog
 │
-├── documentation/
-│   ├── Chapter_1_Project_Overview
-│   ├── Chapter_2_Data_Architecture
-│   ├── Chapter_3_Data_Preparation_and_Engineering
-│   ├── Chapter_4_Team_Strength_and_Match_Prediction
-│   ├── Chapter_5_Monte_Carlo_Tournament_Simulation
-│   └── Chapter_6_Power_BI_and_Analytical_Insights
+documentation/
+│
+├── chapters/
+│   ├── Chapter_1_Project_Overview.pdf
+│   ├── Chapter_2_Data_Architecture.pdf
+│   ├── Chapter_3_Data_Preparation_and_Engineering.pdf
+│   ├── Chapter_4_Team_Strength_and_Match_Prediction.pdf
+│   ├── Chapter_5_Monte_Carlo_Tournament_Simulation.pdf
+│   └── Chapter_6_Power_BI_and_Analytical_Insights.pdf
+│
+├── technical_reference/
+│   ├── 01_Catalog_Schema_Documentation.md
+│   ├── 02_Table_and_Column_Data_Dictionary.csv
+│   └── 03_Data_Lineage_and_Business_Rules.md
+│
+└── README.md
 │
 ├── powerbi/
 │   └── AFC Asian Cup 2027 Simulation
