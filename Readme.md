@@ -324,6 +324,22 @@ This project is developed for educational, portfolio, and analytical demonstrati
 The simulation results are probabilistic estimates based on historical data and simplified statistical assumptions. They should not be interpreted as official AFC predictions or guaranteed tournament outcomes.
 
 ---
+## ☕ Support This Project
+
+If you find this project useful, learn something from the implementation, or would like to support the development of future data engineering projects, you can show your appreciation through the platforms below.
+
+Your support is entirely voluntary and greatly appreciated.
+
+**International Support**
+- [Buy me a coffee on Ko-fi](https://ko-fi.com/adityakama)
+
+**Support from Indonesia**
+- [Support via Trakteer](https://trakteer.id/adityakama)
+
+Thank you for your interest and support!
+
+Every contribution helps encourage the development of more open learning projects in Data Engineering, Data Analytics, and Predictive Modeling.
+---
 
 ## Author
 
